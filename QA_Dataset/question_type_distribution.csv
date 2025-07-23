@@ -1,0 +1,10 @@
+question_type,count
+Visual Attribute Grounding,68636
+Plant Species Identification,34151
+General Health Assessment,32099
+Specific Disease Identification,29926
+Detailed Verification,29324
+Comprehensive Description,27809
+Counterfactual Reasoning,27242
+Causal Reasoning,26223
+Existence & Sanity Check,2845
